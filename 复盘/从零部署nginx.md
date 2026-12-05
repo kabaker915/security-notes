@@ -1,35 +1,35 @@
-#装
-sudo apt update
-sudo apt install -y nginx
+#装\
+sudo apt update\
+sudo apt install -y nginx\
 nginx -v
 
 ---
 
 #建站点
-sudo mkdir -p /var/www/mysite
-sudo nano /var/www/mysite/index.html              # ← 漏的
-sudo nano /etc/nginx/conf.d/mysite.conf           # ← 漏的
+sudo mkdir -p /var/www/mysite\
+sudo nano /var/www/mysite/index.html              # ← 漏的\
+sudo nano /etc/nginx/conf.d/mysite.conf           # ← 漏的\
 
 ---
 
 #第二个文件的内容：
-nginx
+nginx\
 
-server {
-    listen 8080;
-    server_name _;
-    root /var/www/mysite;
-    index index.html;
+server {\
+    listen 8080;\
+    server_name _;\
+    root /var/www/mysite;\
+    index index.html;\
 
-    location / {
-        try_files $uri $uri/ =404;
-    }
-}
+    location / {\
+        try_files $uri $uri/ =404;\
+    }\
+}\
 
 ---
 
-#检查 → 生效
-sudo nginx -t
+#检查 → 生效\
+sudo nginx -t\
 sudo systemctl reload nginx
 
 ---
