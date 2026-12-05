@@ -1,4 +1,4 @@
-#装\
+#装
 sudo apt update\
 sudo apt install -y nginx\
 nginx -v
@@ -15,15 +15,15 @@ sudo nano /etc/nginx/conf.d/mysite.conf           # ← 漏的
 #第二个文件的内容：
 nginx\
 
-server {\
+server {
     listen 8080;\
     server_name _;\
     root /var/www/mysite;\
-    index index.html;\
+    index index.html;
 
-    location / {\
-        try_files $uri $uri/ =404;\
-    }\
+    location / {
+        try_files $uri $uri/ =404;
+    }
 }
 
 ---
