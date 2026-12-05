@@ -8,7 +8,7 @@ nginx -v
 #建站点
 sudo mkdir -p /var/www/mysite\
 sudo nano /var/www/mysite/index.html              # ← 漏的\
-sudo nano /etc/nginx/conf.d/mysite.conf           # ← 漏的\
+sudo nano /etc/nginx/conf.d/mysite.conf           # ← 漏的
 
 ---
 
@@ -24,7 +24,7 @@ server {\
     location / {\
         try_files $uri $uri/ =404;\
     }\
-}\
+}
 
 ---
 
@@ -34,7 +34,7 @@ sudo systemctl reload nginx
 
 ---
 
-#验证
-sudo ss -lntp | grep 8080
-curl -I http://127.0.0.1:8080
+#验证\
+sudo ss -lntp | grep 8080\
+curl -I http://127.0.0.1:8080\
 curl -s http://127.0.0.1:8080
