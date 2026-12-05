@@ -12,8 +12,8 @@ bash
 sudo mkdir -p /var/www/mysite
 sudo nano /var/www/mysite/index.html              # ← 漏的
 sudo nano /etc/nginx/conf.d/mysite.conf           # ← 漏的
-第二个文件的内容：
 
+第二个文件的内容：
 nginx
 
 server {
