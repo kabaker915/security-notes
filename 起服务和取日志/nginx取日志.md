@@ -53,3 +53,4 @@ scp kabaker@10.90.129.125:/tmp/log-2026-12-05.log .
 | `scp: Permission denied` | 直接拷 `/var/log/nginx/` 下的文件，权限不够 | 先 `sudo` 复制到 `/tmp` 再传 |
 | 重启后查不到昨天的日志 | journal 非持久化 | `sudo mkdir -p /var/log/journal && sudo systemctl restart systemd-journald` |
 
+    
