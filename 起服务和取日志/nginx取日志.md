@@ -54,4 +54,4 @@ scp kabaker@10.90.129.125:/tmp/log-2026-12-05.log .
 | 重启后查不到昨天的日志 | journal 非持久化 | `sudo mkdir -p /var/log/journal && sudo systemctl restart systemd-journald` |
 
     
-  
+       
